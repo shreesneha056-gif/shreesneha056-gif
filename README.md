@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="mailto:shreesneha056@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/sneha-shree-mu/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://shreesneha056-gif.github.io/portfolio_website/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="https://github.com/shreesneha056-gif"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
@@ -19,7 +20,8 @@
 - 📍 Based in **Bangalore, India**
 - 🧠 I build end-to-end ML pipelines — from raw data to model deployment
 - 💡 Curious about **NLP**, **Deep Learning**, and **Business Intelligence**
-- 📫 Reach me at **shreesneha056@gmail.com**
+- 💼 Open to **full-time roles, internships, and freelance projects**
+- 📫 Reach me at **shreesneha056@gmail.com** or connect on [LinkedIn](https://www.linkedin.com/in/sneha-shree-mu/)
 
 ---
 
