@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Sneha Shree 👋</h1>
 
 <p align="center">
-  <b>Machine Learning Engineer &nbsp;|&nbsp; Data Scientist &nbsp;|&nbsp; Data Analytics Engineer</b><br/>
+  <b>Machine Learning Engineer &nbsp;|&nbsp; Data Scientist &nbsp;|&nbsp; Data Analyst</b><br/>
   <i>Fresher passionate about turning data into decisions</i>
 </p>
 
@@ -27,29 +27,28 @@
 
 ## 🛠️ Tech Stack
 
-**Languages**  
+**Languages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 
-**Machine Learning & Deep Learning**  
+**Machine Learning & Deep Learning**
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 
-**Data & Visualization**  
+**Data & Visualization**
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=flat-square&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 
-**NLP**  
+**NLP**
 ![NLTK](https://img.shields.io/badge/NLTK-154F3C?style=flat-square&logo=python&logoColor=white)
 ![TextBlob](https://img.shields.io/badge/TextBlob-4B8BBE?style=flat-square&logo=python&logoColor=white)
-![SpaCy](https://img.shields.io/badge/SpaCy-09A3D5?style=flat-square&logo=spacy&logoColor=white)
 
-**Tools**  
+**Tools**
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -59,14 +58,14 @@
 
 ## 🚀 Featured Projects
 
-| Project | Description | Tech |
-|--------|-------------|------|
-| [🏦 Bankruptcy Prediction (ANN)](https://github.com/shreesneha056-gif/bankruptcy-prediction-ann) | Corporate bankruptcy prediction with 96% accuracy | Keras, TensorFlow |
-| [🛍️ Women Clothing NLP](https://github.com/shreesneha056-gif/womens-clothing-reviews-nlp) | Sentiment analysis & topic modeling on e-commerce reviews | TextBlob, LDA, NLTK |
-| [👥 Customer 360 Analytics](https://github.com/shreesneha056-gif/customer-360-analytics) | Unified customer profile from transactional data | Python, Pandas |
-| [🔐 Cyber Security Threat Detection](https://github.com/shreesneha056-gif/cyber-security-threat-detection-ml) | ML-based threat classification pipeline | Scikit-learn |
-| [🎬 Movie Recommendation System](https://github.com/shreesneha056-gif/movie-recommendation-collaborative-filtering) | Collaborative filtering recommendation engine | Python, Surprise |
-| [📈 Bankruptcy Prediction (PyTorch + TF)](https://github.com/shreesneha056-gif/bankruptcy-prediction-pytorch-tensorflow) | Framework comparison study on bankruptcy prediction | PyTorch, TensorFlow |
+| Project | Description | Tech | Live Demo |
+|--------|-------------|------|-----------|
+| [🏦 Bankruptcy Prediction (ANN)](https://github.com/shreesneha056-gif/bankruptcy-prediction-ann) | ANN model with 96% accuracy on financial indicators | Keras, TensorFlow | — |
+| [🛍️ Women Clothing NLP](https://github.com/shreesneha056-gif/womens-clothing-reviews-nlp) | Sentiment analysis & topic modeling — 88% accuracy | TextBlob, LDA, NLTK | — |
+| [💼 Sales Intelligence Dashboard](https://github.com/shreesneha056-gif/ecommerce-sales-analysis) | Power BI replica — 11M revenue, 3 categories | Streamlit, Plotly, SQL | [▶ Live](https://ecommerce-sales-analysis-dashboard1.streamlit.app/) |
+| [🛒 Active Seller Performance](https://github.com/shreesneha056-gif/summer-products-sales-analysis) | Power BI replica — 958 merchants, 4 KPIs | Streamlit, Plotly | [▶ Live](https://summer-appucts-sales-analysis-dashboard.streamlit.app/) |
+| [🎮 Sports Global Sales](https://github.com/shreesneha056-gif/video-game-sales-analysis) | Power BI replica — 16K+ games, regional donuts | Streamlit, Plotly, SQL | [▶ Live](https://video-game-sales-analysis-dashboard.streamlit.app/) |
+| [👥 Customer 360 Analytics](https://github.com/shreesneha056-gif/customer-360-analytics) | Unified customer profile from transactional data | Python, Pandas | — |
 
 ---
 
